@@ -1,0 +1,56 @@
+System Audit Report - Software (short)
+Hostname: houda-VirtualBox
+--------------------------
+===== OPERATING SYSTEM =====
+"Ubuntu 24.04.4 LTS"
+===== Kernel Version =====
+6.17.0-19-generic
+===== System Architecture =====
+x86_64
+===== Logged-in Users =====
+houda    seat0        2026-04-16 20:26 (login screen)
+houda    tty2         2026-04-16 20:26 (tty2)
+===== First 10 Installed Packages =====
+accountsservice
+acl
+adduser
+adwaita-icon-theme
+alsa-base
+alsa-topology-conf
+alsa-ucm-conf
+alsa-utils
+amd64-microcode
+anacron
+===== Running Services (first 5) =====
+  UNIT                          LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service       loaded active running Accounts Service
+  avahi-daemon.service          loaded active running Avahi mDNS/DNS-SD Stack
+  colord.service                loaded active running Manage, Install and Generate Color Profiles
+  cron.service                  loaded active running Regular background program processing daemon
+  cups-browsed.service          loaded active running Make remote CUPS printers available locally
+  cups.service                  loaded active running CUPS Scheduler
+  dbus.service                  loaded active running D-Bus System Message Bus
+===== Top 5 Processes by CPU =====
+    PID COMMAND         %CPU
+   9949 ps               250
+   2242 gnome-shell      5.5
+   3167 firefox          3.9
+   4341 Isolated Web Co  3.8
+   5153 gnome-terminal-  0.5
+    910 snapd            0.4
+   9569 kworker/u4:1-ip  0.3
+===== Open Ports =====
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+udp   UNCONN 0      0         127.0.0.54:53         0.0.0.0:*          
+udp   UNCONN 0      0      127.0.0.53%lo:53         0.0.0.0:*          
+udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*          
+udp   UNCONN 0      0            0.0.0.0:53488      0.0.0.0:*          
+udp   UNCONN 0      0        239.2.11.71:8649       0.0.0.0:*          
+udp   UNCONN 0      0               [::]:54122         [::]:*          
+udp   UNCONN 0      0               [::]:5353          [::]:*          
+===== Environment Variables (first 5) =====
+SHELL=/bin/bash
+SESSION_MANAGER=local/houda-VirtualBox:@/tmp/.ICE-unix/2205,unix/houda-VirtualBox:/tmp/.ICE-unix/2205
+QT_ACCESSIBILITY=1
+COLORTERM=truecolor
+XDG_CONFIG_DIRS=/etc/xdg/xdg-ubuntu:/etc/xdg

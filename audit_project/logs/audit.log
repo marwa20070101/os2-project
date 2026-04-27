@@ -1,0 +1,16 @@
+[2026-04-16 22:37:42] Starting short hardware audit
+[2026-04-16 22:37:47] Hash generated for reports/houda-VirtualBox_hardware_short_20260416_223735.txt -> reports/houda-VirtualBox_hardware_short_20260416_223735.txt.hash
+[2026-04-16 22:37:47] Hardware short report saved: reports/houda-VirtualBox_hardware_short_20260416_223735.txt
+[2026-04-16 22:37:47] ALERT: CPU usage is above 80% (100%)
+[2026-04-16 22:37:47] Starting full hardware audit
+[2026-04-16 22:37:48] Hash generated for reports/houda-VirtualBox_hardware_full_20260416_223735.txt -> reports/houda-VirtualBox_hardware_full_20260416_223735.txt.hash
+[2026-04-16 22:37:48] Hardware full report saved: reports/houda-VirtualBox_hardware_full_20260416_223735.txt
+[2026-04-16 22:37:48] ALERT: CPU usage is above 80% (100%)
+[2026-04-16 22:37:48] Starting short software audit
+[2026-04-16 22:37:49] Hash generated for reports/houda-VirtualBox_software_short_20260416_223735.txt -> reports/houda-VirtualBox_software_short_20260416_223735.txt.hash
+[2026-04-16 22:37:49] Software short report saved: reports/houda-VirtualBox_software_short_20260416_223735.txt
+[2026-04-16 22:37:49] Starting full software audit
+[2026-04-16 22:38:14] Hash generated for reports/houda-VirtualBox_software_full_20260416_223735.txt -> reports/houda-VirtualBox_software_full_20260416_223735.txt.hash
+[2026-04-16 22:38:14] Software full report saved: reports/houda-VirtualBox_software_full_20260416_223735.txt
+[2026-04-16 22:38:15] ALERT: CPU usage is above 80% (100%)
+[2026-04-16 22:38:27] All audits completed.

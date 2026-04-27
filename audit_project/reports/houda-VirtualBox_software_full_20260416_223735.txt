@@ -1,0 +1,175 @@
+******SOFTWARE AUDIT REPORT******
+
+***OPERATING SYSTEM INFORMATION***
+
+====== Operating System Name ======
+"Ubuntu"
+
+====== Operating System Version ======
+"24.04.4 LTS (Noble Numbat)"
+
+====== Kernel Name ======
+Linux
+
+====== Kernel Version ======
+6.17.0-19-generic
+
+====== System Architecture ======
+x86_64
+
+====== Hostname ======
+houda-VirtualBox
+
+====== System Uptime ======
+up 2 hours, 14 minutes
+
+***INSTALLED PACKAGES***
+
+====== First 15 Installed Packages ======
+accountsservice
+acl
+adduser
+adwaita-icon-theme
+alsa-base
+alsa-topology-conf
+alsa-ucm-conf
+alsa-utils
+amd64-microcode
+anacron
+apg
+apparmor
+apport
+apport-core-dump-handler
+apport-gtk
+
+***LOGGED IN USERS***
+
+====== Current User ======
+houda
+
+====== Logged-In-Users ======
+houda seat0 2026-04-16
+houda tty2 2026-04-16
+
+====== Last Logged Users(last 15) ======
+houda    tty2         tty2             Thu Apr 16 20:26   still logged in
+houda    seat0        login screen     Thu Apr 16 20:26   still logged in
+reboot   system boot  6.17.0-19-generi Thu Apr 16 20:23   still running
+houda    tty2         tty2             Wed Apr 15 16:01 - crash (1+04:22)
+houda    seat0        login screen     Wed Apr 15 16:01 - crash (1+04:22)
+reboot   system boot  6.17.0-19-generi Wed Apr 15 15:21   still running
+reboot   system boot  6.17.0-19-generi Tue Apr 14 22:19   still running
+houda    tty2         tty2             Mon Apr 13 22:17 - crash (1+00:01)
+houda    seat0        login screen     Mon Apr 13 22:17 - crash (1+00:01)
+reboot   system boot  6.17.0-19-generi Mon Apr 13 22:16   still running
+houda    tty2         tty2             Mon Apr 13 13:35 - crash  (08:40)
+houda    seat0        login screen     Mon Apr 13 13:35 - crash  (08:40)
+reboot   system boot  6.17.0-19-generi Mon Apr 13 13:33   still running
+houda    tty2         tty2             Sun Apr 12 21:47 - crash  (15:46)
+houda    seat0        login screen     Sun Apr 12 21:47 - crash  (15:46)
+
+***RUNNING SERVICES***
+
+====== First 15 Running Services ======
+UNIT
+accounts-daemon.service
+avahi-daemon.service
+colord.service
+cron.service
+cups-browsed.service
+cups.service
+dbus.service
+fwupd.service
+ganglia-monitor.service
+gdm.service
+gnome-remote-desktop.service
+kerneloops.service
+ModemManager.service
+NetworkManager.service
+
+====== Failed Services ======
+UNIT
+
+0
+
+====== Active Processes (TOP 15 CPU) ======
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+houda       9990  150  0.2  13756  4848 pts/1    R+   22:37   0:00 ps aux --sort=-%cpu
+houda       2242  5.5  8.0 3775140 162408 ?      Ssl  20:26   7:12 /usr/bin/gnome-shell
+houda       3167  3.9 15.1 11968100 305556 ?     Sl   20:28   5:11 /snap/firefox/8107/usr/lib/firefox/firefox
+houda       4341  3.8 11.9 11392916 239812 ?     Sl   20:29   4:54 /snap/firefox/8107/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:42393 -prefMapHandle 1:283255 -jsInitHandle 2:156136 -parentBuildID 20260404010525 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {0777c03a-800c-4c62-bec2-982e57e73fb8} -parentPid 3167 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/8107/usr/lib/firefox/omni.ja -appomni /snap/firefox/8107/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8107/usr/lib/firefox/browser 7 tab
+houda       9966  2.8  0.1   9948  3720 pts/1    S+   22:37   0:00 bash scripts/software_audit.sh
+houda       5153  0.5  2.3 752148 47968 ?        Ssl  20:31   0:43 /usr/libexec/gnome-terminal-server
+root         910  0.4  0.9 1850276 19092 ?       Ssl  20:24   0:36 /snap/snapd/current/usr/lib/snapd/snapd
+houda       9822  0.3  0.1  10212  3968 pts/1    S+   22:37   0:00 /bin/bash ./audit.sh
+root        9569  0.3  0.0      0     0 ?        I    22:30   0:01 [kworker/u4:1-ipv6_addrconf]
+root        8201  0.2  0.0      0     0 ?        I    21:49   0:07 [kworker/u4:0-events_unbound]
+houda       9660  0.2  1.4 458984 29552 ?        Sl   22:32   0:00 /usr/bin/gnome-terminal.real --wait
+root        9658  0.2  0.0      0     0 ?        I<   22:32   0:00 [kworker/0:0H-kblockd]
+houda       9757  0.2  3.1 2570868 64348 ?       Sl   22:35   0:00 /snap/firefox/8107/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:43713 -prefMapHandle 1:283255 -jsInitHandle 2:156136 -parentBuildID 20260404010525 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {795e26ff-56a5-4d09-b817-dcfe725a7c02} -parentPid 3167 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/8107/usr/lib/firefox/omni.ja -appomni /snap/firefox/8107/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8107/usr/lib/firefox/browser 37 tab
+root        9674  0.2  0.0      0     0 ?        I    22:32   0:00 [kworker/u4:5-ipv6_addrconf]
+
+====== Top Memory Processes ======
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+houda       3167  3.9 15.1 11968100 305556 ?     Sl   20:28   5:11 /snap/firefox/8107/usr/lib/firefox/firefox
+houda       4341  3.8 11.9 11392916 239812 ?     Sl   20:29   4:54 /snap/firefox/8107/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:42393 -prefMapHandle 1:283255 -jsInitHandle 2:156136 -parentBuildID 20260404010525 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {0777c03a-800c-4c62-bec2-982e57e73fb8} -parentPid 3167 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/8107/usr/lib/firefox/omni.ja -appomni /snap/firefox/8107/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8107/usr/lib/firefox/browser 7 tab
+houda       3049  0.1 11.1 1132956 224288 ?      Ssl  20:27   0:12 /usr/libexec/xdg-desktop-portal-gnome
+houda       2242  5.5  8.0 3775140 162408 ?      Ssl  20:26   7:12 /usr/bin/gnome-shell
+houda       9757  0.2  3.1 2570868 64348 ?       Sl   22:35   0:00 /snap/firefox/8107/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:43713 -prefMapHandle 1:283255 -jsInitHandle 2:156136 -parentBuildID 20260404010525 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {795e26ff-56a5-4d09-b817-dcfe725a7c02} -parentPid 3167 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/8107/usr/lib/firefox/omni.ja -appomni /snap/firefox/8107/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8107/usr/lib/firefox/browser 37 tab
+houda       9575  0.0  3.1 2570852 64260 ?       Sl   22:30   0:00 /snap/firefox/8107/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:43713 -prefMapHandle 1:283255 -jsInitHandle 2:156136 -parentBuildID 20260404010525 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {88008180-6b00-4ae4-ad27-4019b859e768} -parentPid 3167 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/8107/usr/lib/firefox/omni.ja -appomni /snap/firefox/8107/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8107/usr/lib/firefox/browser 36 tab
+houda       9450  0.0  3.1 2570852 64004 ?       Sl   22:25   0:00 /snap/firefox/8107/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:43714 -prefMapHandle 1:283255 -jsInitHandle 2:156136 -parentBuildID 20260404010525 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {b38d88f8-a27f-4004-affd-e461bd0f75a4} -parentPid 3167 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/8107/usr/lib/firefox/omni.ja -appomni /snap/firefox/8107/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8107/usr/lib/firefox/browser 35 tab
+houda       3818  0.1  3.0 2633780 60564 ?       Sl   20:28   0:14 /snap/firefox/8107/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:35251 -prefMapHandle 1:283255 -jsInitHandle 2:156136 -parentBuildID 20260404010525 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {5ed81d6e-28ba-499c-b6e7-cef909d33463} -parentPid 3167 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/8107/usr/lib/firefox/omni.ja -appomni /snap/firefox/8107/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8107/usr/lib/firefox/browser 5 tab
+houda       4150  0.0  2.6 2893204 53940 ?       Sl   20:29   0:04 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+houda       5153  0.5  2.3 752148 47968 ?        Ssl  20:31   0:43 /usr/libexec/gnome-terminal-server
+houda       5262  0.1  1.7 1197488 35752 ?       Sl   20:34   0:09 /usr/bin/nautilus --gapplication-service
+houda       3746  0.0  1.7 2607172 34388 ?       Sl   20:28   0:07 /snap/firefox/8107/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:35164 -prefMapHandle 1:283255 -jsInitHandle 2:156136 -parentBuildID 20260404010525 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {55ddd6ce-ae5f-48f0-b809-2c2a2051703a} -parentPid 3167 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/8107/usr/lib/firefox/omni.ja -appomni /snap/firefox/8107/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8107/usr/lib/firefox/browser 3 tab
+root        6461  0.0  1.4 616468 30136 ?        Ssl  20:56   0:04 /usr/libexec/fwupd/fwupd
+houda       9660  0.2  1.4 458984 29552 ?        Sl   22:32   0:00 /usr/bin/gnome-terminal.real --wait
+
+====== Open Ports ======
+tcp   LISTEN 0      4096       127.0.0.1:631        0.0.0.0:*          
+tcp   LISTEN 0      5            0.0.0.0:8649       0.0.0.0:*          
+tcp   LISTEN 0      4096         0.0.0.0:22         0.0.0.0:*          
+tcp   LISTEN 0      200        127.0.0.1:5432       0.0.0.0:*          
+tcp   LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*          
+tcp   LISTEN 0      4096      127.0.0.54:53         0.0.0.0:*          
+tcp   LISTEN 0      4096           [::1]:631           [::]:*          
+tcp   LISTEN 0      4096            [::]:22            [::]:*          
+
+====== Active Network Connection (first 15 ) ======
+
+====== Current Directory Path ======
+/home/houda/Downloads/audit_project
+
+====== Envirenment Variables ======
+SHELL=/bin/bash
+SESSION_MANAGER=local/houda-VirtualBox:@/tmp/.ICE-unix/2205,unix/houda-VirtualBox:/tmp/.ICE-unix/2205
+QT_ACCESSIBILITY=1
+COLORTERM=truecolor
+XDG_CONFIG_DIRS=/etc/xdg/xdg-ubuntu:/etc/xdg
+XDG_MENU_PREFIX=gnome-
+GNOME_DESKTOP_SESSION_ID=this-is-deprecated
+GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+GNOME_SHELL_SESSION_MODE=ubuntu
+SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+MEMORY_PRESSURE_WRITE=c29tZSAyMDAwMDAgMjAwMDAwMAA=
+XMODIFIERS=@im=ibus
+DESKTOP_SESSION=ubuntu
+GTK_MODULES=gail:atk-bridge
+PWD=/home/houda/Downloads/audit_project
+
+====== Sudo Users ======
+houda
+
+====== Cron Jobs ======
+* * * * * /bin/bash /home/houda/Downloads/audit_project/audit.sh auto >> /home/houda/Downloads/audit_project/cron.log 2>&1
+
+====== System Log Errors (Last 15) ======
+Apr 16 20:24:18 houda-VirtualBox kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+Apr 16 20:24:18 houda-VirtualBox kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+Apr 16 20:24:18 houda-VirtualBox kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+Apr 16 20:26:39 houda-VirtualBox gdm-password][1951]: gkr-pam: unable to locate daemon control file
+Apr 16 20:26:45 houda-VirtualBox gdm3[1224]: Gdm: on_display_added: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+Apr 16 20:27:50 houda-VirtualBox gdm3[1224]: Gdm: on_display_removed: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+
+******SOFTWARE AUDIT COMPLETED******

@@ -1,0 +1,48 @@
+System Audit Report - Hardware (short)
+Hostname: houda-VirtualBox
+--------------------------
+===== CPU =====
+Intel(R) Core(TM) i3-6006U CPU @ 2.00GHz
+Cores: 1
+===== Memory =====
+Total: 1966 MB, Available: 816 MB
+===== Disk =====
+sda       25G disk
+===== Network =====
+Primary IP: 10.0.2.15
+===== GPU =====
+00:02.0 VGA compatible controller: VMware SVGA II Adapter
+===== Uptime =====
+up 2 hours, 13 minutes
+===== Motherboard =====
+VirtualBox
+===== Battery =====
+  native-path:          BAT0
+  vendor:               innotek
+  model:                1
+  serial:               0
+  power supply:         yes
+  updated:              Thu 16 Apr 2026 10:37:44 PM CET (3 seconds ago)
+  has history:          yes
+  has statistics:       yes
+  battery
+    present:             yes
+    rechargeable:        yes
+    state:               discharging
+    warning-level:       none
+    energy:              17.5 Wh
+    energy-empty:        0 Wh
+    energy-full:         50 Wh
+    energy-full-design:  50 Wh
+    energy-rate:         0 W
+    voltage:             10 V
+    charge-cycles:       N/A
+    percentage:          35%
+    capacity:            100%
+    icon-name:          'battery-good-symbolic'
+  History (charge):
+    1776375409	35.000	discharging
+  History (rate):
+    1776375439	0.000	discharging
+    1776375409	119.609	discharging
+
